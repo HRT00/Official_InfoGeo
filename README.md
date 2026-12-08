@@ -1,5 +1,9 @@
 <h3 align="center">InfoGeo: Information-Theoretic Object-Centric Learning<br>for Cross-View Generalizable UAV Geo-Localization</h3>
 
+<h5 align="center">
+  If you like our project, please give us a star ⭐️ for the continuous updates.
+</h5>
+
 <p align="center">
   <a href="https://github.com/HRT00/Official_InfoGeo"><img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white" alt="GitHub repository"></a>
   <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="MIT License"></a>
