@@ -34,7 +34,7 @@
   <a href="#how-to-use">Getting Started</a> ·
   <a href="#training">Training</a> ·
   <a href="#evaluation">Evaluation</a> ·
-  <a href="#rerun-11-26">Reproduction Logs</a> ·
+  <a href="#reprodurce">Reproduction Logs</a> ·
   <a href="#citation">Citation</a>
 </p>
 
@@ -179,7 +179,7 @@ CUDA_VISIBLE_DEVICES=0 bash scripts/gta_cross_area.sh eval \
 Both SUES-200 launchers use `Testing/150` with **4,000 drone queries and 200 satellite gallery images**. For comparison with the recorded results below, use the indicated checkpoint epoch and evaluation batch size of 128.
 
 <a id="rerun-11-26"></a>
-### (6) Reproduction Logs · `rerun_11_26`
+### (6) Reproduction Logs
 
 We include the training logs and separate checkpoint evaluation records from **`rerun_11_26`** in `results/`. These records cover DenseUAV and University-1652 transfer to SUES-200 at 150 m. [Result logs](results/)
 
