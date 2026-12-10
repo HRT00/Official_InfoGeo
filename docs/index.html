@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>InfoGeo | ICML 2026</title>
+<meta name="description" content="Information-Theoretic Object-Centric Learning for Cross-View Generalizable UAV Geo-Localization. ICML 2026. Paper, code, checkpoints and reproduction records.">
+<meta property="og:type" content="website"><meta property="og:title" content="InfoGeo | ICML 2026">
+<meta property="og:description" content="Learning what stays invariant across UAV and satellite views.">
+<meta property="og:url" content="https://hrt00.github.io/Official_InfoGeo/">
+<meta property="og:image" content="https://hrt00.github.io/Official_InfoGeo/static/overview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="static/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="topnav" aria-label="Main navigation"><div class="nav-inner"><a class="brand" href="#top"><img src="static/logo.svg" width="30" height="30" alt="">InfoGeo</a><div class="nav-links"><a href="#method">Method</a><a href="#results">Results</a><a href="#start">Quick start</a><a href="#citation">Citation</a></div><a class="nav-code" href="https://github.com/HRT00/Official_InfoGeo">GitHub</a></div></nav>
+<header class="hero" id="top"><div class="hero-grid" aria-hidden="true"></div><div class="wrap hero-inner">
+<p class="eyebrow">ICML 2026 <span>•</span> CROSS-VIEW GEO-LOCALIZATION</p>
+<h1>Info<span>Geo</span></h1>
+<p class="subtitle">Information-Theoretic Object-Centric Learning<br class="desktop"> for Cross-View Generalizable UAV Geo-Localization</p>
+<div class="authors"><p>
+  <a href="https://hrt00.github.io/hyzhang.github.io/" target="_blank">Hongyang Zhang<sup>1,*</sup></a>,&nbsp;
+  Maonan Wang<sup>2,3,*</sup>,&nbsp;
+  Ziyao Wang<sup>1</sup>,&nbsp;
+  Hongrui Yin<sup>1,2</sup>,&nbsp;
+  Man On Pun<sup>1,†</sup>
+</p>
+
+<p>
+  <sup>1</sup>CUHK-Shenzhen;
+  <sup>2</sup>CUHK;
+  <sup>3</sup>Shanghai AI Lab
+</p>
+
+<p>
+  <sup>*</sup>Equal contribution. <sup>†</sup>Corresponding author.
+</p></div>
+<div class="resource-links"><a class="button primary" href="https://arxiv.org/abs/2605.07099">Read the paper</a><a class="button" href="https://github.com/HRT00/Official_InfoGeo">Explore the code</a><a class="button" href="https://drive.google.com/drive/folders/14cTbTPOniN_VlJrifTMdjWJ3foGgqIuq">Model checkpoints</a></div>
+<p class="hero-note">Object-centric representations. View-invariant structure.</p>
+</div></header>
+<main id="main">
+<section class="intro wrap" aria-labelledby="intro-title"><p class="eyebrow">THE IDEA</p><h2 id="intro-title">Find the place.<br>Keep the structure.</h2><div><p class="lead">A UAV and a satellite can see the same place very differently. InfoGeo learns the object relationships that survive this change of viewpoint.</p><p>Regional appearance, weather and visual clutter make cross-view matching difficult. We frame object-centric learning as an information bottleneck: retain information shared across views and suppress view-specific noise.</p><a class="text-link" href="#method">Explore the framework</a></div></section>
+<section id="method" class="wrap section"><div class="section-heading"><div><p class="eyebrow">HOW IT WORKS</p><h2>From objects to place.</h2></div><p>Learn structural relations across views,<br>then match UAV imagery to satellite views.</p></div>
+<figure class="framework"><a href="static/overview.png" target="_blank" rel="noopener" aria-label="Open the InfoGeo framework figure at full size"><img src="static/overview.png" alt="InfoGeo framework: information-theoretic object-centric learning for cross-view UAV geo-localization" width="1400" loading="lazy"></a><figcaption>The InfoGeo framework. Open the figure to inspect it at full resolution.</figcaption></figure>
+<div class="principles"><article><span class="symbol" aria-hidden="true">◎</span><h3>Represent objects</h3><p>Object-centric learning organizes fine-grained visual information in cluttered UAV scenes.</p></article><article><span class="symbol" aria-hidden="true">⌘</span><h3>Align structure</h3><p>Align object-centric structural relations to preserve information shared by different views.</p></article><article><span class="symbol" aria-hidden="true">⊖</span><h3>Suppress noise</h3><p>Cross-view knowledge constraints reduce view-specific information through the information bottleneck objective.</p></article></div></section>
+<section id="results" class="results section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">RELEASED REPRODUCTION RECORDS</p><h2>Transfer across datasets.</h2></div><a class="text-link" href="https://github.com/HRT00/Official_InfoGeo/tree/main/results">View the logs</a></div>
+<p class="lead">Train on DenseUAV or University-1652. Evaluate drone-to-satellite retrieval on SUES-200 at 150 m.</p>
+<div class="scores"><article><p>DenseUAV <span>to SUES-200</span></p><strong>89.85<span>%</span></strong><p>Recall@1 · checkpoint epoch 1</p></article><article><p>University-1652 <span>to SUES-200</span></p><strong>92.73<span>%</span></strong><p>Recall@1 · checkpoint epoch 28</p></article><div class="protocol"><h3>Evaluation protocol</h3><dl><div><dt>Drone queries</dt><dd>4,000</dd></div><div><dt>Satellite gallery</dt><dd>200</dd></div><div><dt>Batch size</dt><dd>128</dd></div><div><dt>Flight altitude</dt><dd>150 m</dd></div></dl></div></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Detailed reproduction metrics"><table><caption>Checkpoint evaluation metrics (%) from the released logs</caption><thead><tr><th scope="col">Training dataset</th><th scope="col">R@1</th><th scope="col">R@5</th><th scope="col">R@10</th><th scope="col">AP</th><th scope="col">Record</th></tr></thead><tbody><tr><th scope="row">DenseUAV</th><td>89.8500</td><td>97.4750</td><td>98.8750</td><td>91.6127</td><td><a href="https://github.com/HRT00/Official_InfoGeo/blob/main/results/dense_to_sues150/eval.log">Epoch 1</a></td></tr><tr><th scope="row">University-1652</th><td>92.7250</td><td>97.9500</td><td>99.1750</td><td>93.9302</td><td><a href="https://github.com/HRT00/Official_InfoGeo/blob/main/results/university_to_sues150/eval.log">Epoch 28</a></td></tr></tbody></table></div>
+<p class="note">Recorded environments: DenseUAV uses PyTorch 2.6.0+cu124; University-1652 uses 2.0.1+cu118. These are repository checkpoint records, not new runs or a comparison with other methods. The GTA-UAV launcher is available; a corresponding result log is not included.</p></div></section>
+<section class="wrap section" id="start"><div class="section-heading"><div><p class="eyebrow">FROM PAPER TO PRACTICE</p><h2>Start with a released recipe.</h2></div><a class="text-link" href="https://github.com/HRT00/Official_InfoGeo#quick-start">Full setup guide</a></div><p class="lead">Linux or WSL, Python 3.10, and an NVIDIA CUDA GPU. The default requirements pin PyTorch 2.0.1 with CUDA 11.8.</p>
+<div class="setup"><div><h3>Prepare the environment</h3><p>Clone the code and unpack the bundled DINOv2 implementation. Download the datasets and a matching InfoGeo checkpoint before evaluating.</p><p><a href="https://github.com/HRT00/Official_InfoGeo#datasets">Dataset layout and sources</a><br><a href="https://drive.google.com/drive/folders/14cTbTPOniN_VlJrifTMdjWJ3foGgqIuq">Download checkpoints</a></p></div><div class="codebox"><div class="code-header"><span>Bash · installation</span><button type="button" data-copy="install-code" hidden>Copy</button></div><pre><code id="install-code">git clone https://github.com/HRT00/Official_InfoGeo.git
+cd Official_InfoGeo
+conda create -n cvgl python=3.10 -y
+conda activate cvgl
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+unzip -q dinov2-main.zip -d vendor</code></pre></div></div>
+<div class="setup"><div><h3>Evaluate a checkpoint</h3><p>Choose the recipe that matches your checkpoint. Replace both placeholder paths with your local dataset directory and checkpoint file.</p><label for="recipe">Experiment recipe</label><select id="recipe"><option value="dense_to_sues150">DenseUAV to SUES-200 · 150 m</option><option value="university_to_sues150">University-1652 to SUES-200 · 150 m</option><option value="gta_cross_area">GTA-UAV · cross-area</option></select><p class="note">For training, prepare the DINOv2 backbone weights and use the same launcher in <code>train</code> mode. See the <a href="https://github.com/HRT00/Official_InfoGeo#training">training instructions</a>.</p></div><div class="codebox"><div class="code-header"><span>Bash · evaluation</span><button type="button" data-copy="eval-code" hidden>Copy</button></div><pre><code id="eval-code">export DATA_ROOT=/path/to/datasets
+CUDA_VISIBLE_DEVICES=0 bash scripts/dense_to_sues150.sh eval \
+  --checkpoint /path/to/dense_checkpoint.pth</code></pre><p id="recipe-note">DenseUAV-trained checkpoint · SUES-200 Testing/150</p></div></div><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p><noscript><p>Copy code directly from the blocks above. All three experiment commands are available in the <a href="https://github.com/HRT00/Official_InfoGeo#evaluation">README evaluation guide</a>.</p></noscript></section>
+<section class="wrap section updates" id="news"><div><p class="eyebrow">PROJECT UPDATES</p><h2>News.</h2></div><ol><li><time datetime="2026-07-30">Jul 30, 2026</time><span>InfoGeo model and evaluation code released.</span></li><li><time datetime="2026-06-13">Jun 13, 2026</time><span>Model checkpoints released.</span></li><li><time datetime="2026-05-26">May 26, 2026</time><span>Featured by <a href="https://mp.weixin.qq.com/s/S_7yeJJbXJIqsDUSS8Mf-w">Visual-Language Navigation on WeChat</a>.</span></li><li><time datetime="2026-05-08">May 08, 2026</time><span>Preprint available on <a href="https://arxiv.org/abs/2605.07099">arXiv</a>.</span></li><li><time datetime="2026-05-01">May 01, 2026</time><span>Accepted to ICML 2026.</span></li></ol></section>
+<section class="citation section" id="citation"><div class="wrap"><p class="eyebrow">BUILDING ON INFOGEO</p><h2>Cite this work.</h2><p>If InfoGeo supports your research, please consider citing our paper.</p><div class="codebox"><div class="code-header"><span>BibTeX</span><button type="button" data-copy="bibtex" hidden>Copy citation</button></div><pre><code id="bibtex">@InProceedings{pmlr-v306-zhang26gg,
+  title = 	 {{I}nfo{G}eo: Information-Theoretic Object-Centric Learning for Cross-View Generalizable {UAV} Geo-Localization},
+  author =       {Zhang, Hongyang and Wang, Maonan and Wang, Ziyao and Yin, Hongrui and Pun, Man On},
+  booktitle = 	 {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = 	 {159097--159121},
+  year = 	 {2026},
+  volume = 	 {306},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {06--11 Jul},
+  publisher =    {PMLR}
+}</code></pre></div></div></section>
+</main><footer class="wrap"><a class="brand" href="#top"><img src="static/logo.svg" width="28" height="28" alt="">InfoGeo</a><p>Built on <a href="https://github.com/Genera1Z/DIAS">DIAS</a> and <a href="https://github.com/GaoShuang98/CVCities">CVCities</a>.<br>Presentation inspired by <a href="https://github.com/UCSC-VLAA/OpenEmbed">OpenEmbed</a>.</p><a href="mailto:hongyangzhang1@link.cuhk.edu.cn">Contact the authors</a></footer>
+</body></html>
