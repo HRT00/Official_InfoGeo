@@ -33,7 +33,7 @@
 <p>
   <a href="https://arxiv.org/abs/2605.07099"><img src="https://img.shields.io/badge/arXiv-2605.07099-b31b1b" alt="arXiv 2605.07099"></a>
   <img src="https://img.shields.io/badge/ICML-2026-168bba" alt="ICML 2026">
-  <a href="scripts/"><img src="https://img.shields.io/badge/Recipes-3-168bba" alt="Three experiment recipes"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="MIT License"></a>
   <a href="https://drive.google.com/drive/folders/14cTbTPOniN_VlJrifTMdjWJ3foGgqIuq"><img src="https://img.shields.io/badge/Weights-Download-269886" alt="Download checkpoints"></a>
 </p>
 
