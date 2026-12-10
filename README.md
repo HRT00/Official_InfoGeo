@@ -224,7 +224,7 @@ Both SUES-200 launchers use `Testing/150` with **4,000 drone queries and 200 sat
 <a id="reprodurce"></a>
 ## 📋 Reproduction logs
 
-We include the training logs and separate checkpoint evaluation records from **`rerun_11_26`** in `results/`. These records cover DenseUAV and University-1652 transfer to SUES-200 at 150 m. [Result logs](results/)
+We include the training logs and separate checkpoint evaluation records from **`rerun_11_26`** in `results/`. These records cover DenseUAV and University-1652 transfer to SUES-200 at 150 m (see [Result logs](results/)).
 
 | Training dataset | Checkpoint epoch | R@1 (%) | AP (%) | Training log | Evaluation log |
 | --- | ---: | ---: | ---: | --- | --- |
