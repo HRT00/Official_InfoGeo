@@ -327,3 +327,12 @@ footer>p{order:3;width:100%}
 .hero-line{line-height:1.32}
 .hero-description{max-width:870px;margin-left:auto;margin-right:auto}
 @media(max-width:600px){.hero>.eyebrow{gap:14px}.venue{padding:0;border-right:0;font-size:15px}.venue img{width:96px}.hero>.eyebrow>span{flex-basis:100%}.hero-line{font-size:25px}.hero-description{font-size:13px}}
+.conference-signature{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0 auto 30px}
+.conference-signature>a{display:inline-flex;align-items:center;gap:12px;line-height:1;color:#172b43;text-decoration:none}
+.conference-name{font-size:20px;font-weight:750;letter-spacing:.045em}
+.conference-year{border-left:1px solid #c8d7dc;padding-left:12px;font-size:19px;font-weight:500;color:#167d8d;letter-spacing:.04em}
+.conference-detail{font-size:10px;letter-spacing:.06em;color:#637386}
+.hero h1.project-wordmark{margin:0 auto 24px;line-height:1;font-size:inherit;max-width:400px}
+.project-wordmark>img{width:100%;height:auto}
+.brand>img{width:126px;height:auto}
+@media(max-width:600px){.conference-signature{margin-bottom:28px}.conference-name{font-size:17px}.conference-year{font-size:17px}.conference-detail{font-size:9px;letter-spacing:.025em}.hero h1.project-wordmark{width:280px;max-width:100%;margin-bottom:23px}.brand>img{width:112px;height:auto}.subtitle{font-size:18px}}
