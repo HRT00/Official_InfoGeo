@@ -336,3 +336,9 @@ footer>p{order:3;width:100%}
 .project-wordmark>img{width:100%;height:auto}
 .brand>img{width:126px;height:auto}
 @media(max-width:600px){.conference-signature{margin-bottom:28px}.conference-name{font-size:17px}.conference-year{font-size:17px}.conference-detail{font-size:9px;letter-spacing:.025em}.hero h1.project-wordmark{width:280px;max-width:100%;margin-bottom:23px}.brand>img{width:112px;height:auto}.subtitle{font-size:18px}}
+
+/* Official ICML artwork, with the year separate from the original logo. */
+.conference-signature .conference-logo{width:139px;height:auto}
+.conference-signature>a{gap:18px}
+.conference-signature .conference-year{padding-left:18px;font-size:22px}
+@media(max-width:600px){.conference-signature .conference-logo{width:122px}.conference-signature>a{gap:14px}.conference-signature .conference-year{padding-left:14px;font-size:20px}}
