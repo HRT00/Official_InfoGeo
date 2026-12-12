@@ -1,0 +1,148 @@
+protocol,condition,method,recall_at_1_percent,average_precision_percent,source
+Cross-dataset transfer,University-1652 → SUES-200,MCCG,70.31,74.58,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,MCCG,17.54,13.01,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,MCCG,80.09,83.18,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,MCCG,50.52,55.35,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,Sample4Geo,82.03,85.12,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,Sample4Geo,33.46,22.28,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,Sample4Geo,78.94,81.86,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,Sample4Geo,37.9,42.54,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,DAC,87.65,89.8,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,DAC,37.81,26.99,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,DAC,86.44,88.7,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,DAC,45.41,50.03,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,CAMP,88.34,90.49,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,CAMP,36.94,26.39,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,CAMP,86.79,88.93,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,CAMP,44.11,48.6,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,MFRGN,78.28,81.75,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,MFRGN,23.6,16.08,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,MFRGN,67.22,71.14,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,MFRGN,37.95,41.73,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,EM-CVGL,74.45,78.51,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,EM-CVGL,13.47,10.19,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,EM-CVGL,56.43,61.54,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,EM-CVGL,32.76,38.05,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,CVcities,90.27,91.77,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,CVcities,38.87,28.44,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,CVcities,89.67,91.34,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,CVcities,66.08,70.01,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,Game4Loc,86.75,89.07,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,Game4Loc,17.76,13.62,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,Game4Loc,67.19,71.4,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,Game4Loc,26.47,31.05,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,MMGeo,85.01,87.6,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,MMGeo,22.88,18.54,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,MMGeo,79.05,82.05,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,MMGeo,33.92,38.28,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,InfoGeo,93.38,94.35,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,InfoGeo,39.88,29.13,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,InfoGeo,93.42,94.55,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,InfoGeo,68.16,72.15,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → SUES-200,InfoGeo*,95.07,95.85,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,University-1652 → DenseUAV,InfoGeo*,42.3,31.78,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → SUES-200,InfoGeo*,93.41,94.52,https://arxiv.org/html/2605.07099v5#S4.T1
+Cross-dataset transfer,DenseUAV → University-1652,InfoGeo*,69.37,73.21,https://arxiv.org/html/2605.07099v5#S4.T1
+University-1652 → SUES: altitude,150 m,MCCG,57.62,62.8,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,MCCG,66.83,71.6,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,MCCG,74.25,78.35,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,MCCG,82.55,85.57,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,Sample4Geo,70.05,74.93,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,Sample4Geo,80.68,83.9,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,Sample4Geo,87.35,89.72,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,Sample4Geo,90.03,91.91,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,DAC,76.65,80.56,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,DAC,86.45,89.0,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,DAC,92.95,94.18,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,DAC,94.53,95.45,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,CAMP,78.9,82.38,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,CAMP,86.83,89.28,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,CAMP,91.95,93.63,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,CAMP,95.68,96.65,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,MFRGN,65.9,70.93,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,MFRGN,74.28,78.38,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,MFRGN,85.05,87.61,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,MFRGN,87.88,90.06,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,EM-CVGL,60.03,65.69,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,EM-CVGL,71.5,76.17,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,EM-CVGL,80.35,83.85,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,EM-CVGL,85.93,88.34,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,Game4Loc,79.03,82.5,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,Game4Loc,86.03,88.37,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,Game4Loc,90.25,92.08,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,Game4Loc,91.7,93.32,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,MMGeo,73.08,77.45,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,MMGeo,82.73,85.92,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,MMGeo,90.33,92.03,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,MMGeo,93.9,95.01,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,CVcities,82.73,85.6,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,CVcities,90.08,91.63,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,CVcities,94.35,95.12,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,CVcities,93.9,94.74,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,InfoGeo,90.87,92.53,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,InfoGeo,94.2,95.12,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,InfoGeo,96.08,96.3,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,InfoGeo,96.31,96.75,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,150 m,InfoGeo*,91.8,93.18,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,200 m,InfoGeo*,95.4,96.15,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,250 m,InfoGeo*,96.58,97.08,https://arxiv.org/html/2605.07099v5#A3.T9
+University-1652 → SUES: altitude,300 m,InfoGeo*,96.48,97.0,https://arxiv.org/html/2605.07099v5#A3.T9
+DenseUAV → SUES: altitude,150 m,MCCG,64.72,69.64,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,MCCG,78.95,82.27,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,MCCG,87.38,89.54,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,MCCG,89.3,91.27,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,Sample4Geo,67.0,71.54,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,Sample4Geo,84.18,86.62,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,Sample4Geo,84.93,87.41,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,Sample4Geo,79.65,81.86,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,DAC,82.43,85.19,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,DAC,87.23,89.35,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,DAC,89.7,91.52,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,DAC,86.38,88.72,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,CAMP,72.3,76.12,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,CAMP,89.63,91.59,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,CAMP,90.53,92.35,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,CAMP,94.68,95.66,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,MFRGN,61.5,66.09,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,MFRGN,62.3,66.97,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,MFRGN,72.33,75.58,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,MFRGN,72.73,75.9,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,EM-CVGL,40.45,46.23,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,EM-CVGL,51.78,57.44,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,EM-CVGL,62.67,67.64,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,EM-CVGL,70.82,74.83,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,Game4Loc,53.2,58.94,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,Game4Loc,66.53,70.85,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,Game4Loc,73.85,77.25,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,Game4Loc,75.18,78.55,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,MMGeo,76.15,79.48,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,MMGeo,77.03,80.23,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,MMGeo,80.02,82.9,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,MMGeo,82.98,85.59,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,CVcities,80.2,83.24,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,CVcities,89.73,91.54,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,CVcities,93.83,94.87,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,CVcities,94.9,95.65,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,InfoGeo,88.18,90.33,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,InfoGeo,93.1,94.21,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,InfoGeo,96.0,96.6,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,InfoGeo,96.25,96.7,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,150 m,InfoGeo*,88.7,90.73,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,200 m,InfoGeo*,93.2,94.33,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,250 m,InfoGeo*,95.55,96.23,https://arxiv.org/html/2605.07099v5#A3.T10
+DenseUAV → SUES: altitude,300 m,InfoGeo*,96.18,96.77,https://arxiv.org/html/2605.07099v5#A3.T10
+Adverse weather,Fog + rain,Sample4Geo,37.39,44.13,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Rain + snow,Sample4Geo,45.8,51.58,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + snow,Sample4Geo,26.68,33.05,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + rain,DAC,73.23,76.72,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Rain + snow,DAC,68.97,73.07,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + snow,DAC,45.02,50.57,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + rain,CVcities,75.11,79.06,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Rain + snow,CVcities,85.23,87.79,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + snow,CVcities,72.33,76.51,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + rain,InfoGeo,81.55,84.66,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Rain + snow,InfoGeo,90.3,91.92,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + snow,InfoGeo,76.81,81.25,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + rain,InfoGeo*,82.8,85.49,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Rain + snow,InfoGeo*,92.29,93.56,https://arxiv.org/html/2605.07099v5#S5.T3
+Adverse weather,Fog + snow,InfoGeo*,79.95,82.95,https://arxiv.org/html/2605.07099v5#S5.T3

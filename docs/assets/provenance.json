@@ -1,0 +1,712 @@
+{
+  "paper": "https://arxiv.org/html/2605.07099v5",
+  "sourceArchive": "https://arxiv.org/src/2605.07099v5",
+  "archiveSHA256": "d418b13b197da888fa93abe0bf568f03af887e269b1fc7260155e5318b06dc28",
+  "policy": "Original ICML artwork retained; lossless crops only. No generated research imagery.",
+  "figures": [
+    {
+      "figure": 1,
+      "file": "motivation.png",
+      "original": "imgs/test.png",
+      "sha256": "9e7867641914fa87b31b6e347dc077b233da3a21e08814c46b6c3d1c0b1cc574"
+    },
+    {
+      "figure": 2,
+      "file": "framework.png",
+      "original": "imgs/overall.png",
+      "sha256": "4d46e9467bf82ee0513e6d72b71dbaa4f01f0ebea7556690e7d4f736a765cbc0"
+    },
+    {
+      "figure": 3,
+      "file": "concept-reasoner.png",
+      "original": "imgs/cvvr.png",
+      "sha256": "37c8d7c90c21eabfa6a20c39d8c9f0a48741184c8562899158f838efc6251691"
+    },
+    {
+      "figure": 4,
+      "file": "object-concepts.png",
+      "original": "imgs/ocl.png",
+      "sha256": "ccc5a99093ada932ecaaf9215e3d63ef98e43b171924e6ab8eb042398c5b0f9d"
+    },
+    {
+      "figure": 9,
+      "file": "inference.png",
+      "original": "imgs/inference.png",
+      "sha256": "d1a4e5f293e512a0b42f286ef7fb3c656068f26bb678443102f2dd038c233e9f"
+    },
+    {
+      "figure": 12,
+      "file": "weather.png",
+      "original": "imgs/dino_weather.png",
+      "sha256": "ba4a00e504555335bef344af7bf3adf4d176eaaf937204f454ebe9257c45c6b3"
+    },
+    {
+      "figure": 13,
+      "file": "retrieval.png",
+      "original": "imgs/retrieval.png",
+      "sha256": "b43bf23e0e392cb2629739a222dc4bc0825c57c68220ada8efd5e13a46b3ef5a"
+    }
+  ],
+  "crops": [
+    {
+      "file": "fog-rain-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        94,
+        54,
+        371,
+        330
+      ]
+    },
+    {
+      "file": "fog-rain-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        387,
+        54,
+        664,
+        330
+      ]
+    },
+    {
+      "file": "fog-rain-infogeo-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        714,
+        54,
+        991,
+        330
+      ]
+    },
+    {
+      "file": "fog-rain-infogeo-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1009,
+        54,
+        1286,
+        330
+      ]
+    },
+    {
+      "file": "fog-rain-baseline-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1335,
+        54,
+        1612,
+        330
+      ]
+    },
+    {
+      "file": "fog-rain-baseline-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1630,
+        54,
+        1907,
+        330
+      ]
+    },
+    {
+      "file": "fog-snow-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        94,
+        357,
+        371,
+        633
+      ]
+    },
+    {
+      "file": "fog-snow-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        387,
+        357,
+        664,
+        633
+      ]
+    },
+    {
+      "file": "fog-snow-infogeo-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        714,
+        357,
+        991,
+        633
+      ]
+    },
+    {
+      "file": "fog-snow-infogeo-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1009,
+        357,
+        1286,
+        633
+      ]
+    },
+    {
+      "file": "fog-snow-baseline-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1335,
+        357,
+        1612,
+        633
+      ]
+    },
+    {
+      "file": "fog-snow-baseline-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1630,
+        357,
+        1907,
+        633
+      ]
+    },
+    {
+      "file": "rain-snow-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        94,
+        663,
+        371,
+        939
+      ]
+    },
+    {
+      "file": "rain-snow-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        387,
+        663,
+        664,
+        939
+      ]
+    },
+    {
+      "file": "rain-snow-infogeo-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        714,
+        663,
+        991,
+        939
+      ]
+    },
+    {
+      "file": "rain-snow-infogeo-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1009,
+        663,
+        1286,
+        939
+      ]
+    },
+    {
+      "file": "rain-snow-baseline-satellite.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1335,
+        663,
+        1612,
+        939
+      ]
+    },
+    {
+      "file": "rain-snow-baseline-drone.webp",
+      "source": "imgs/dino_weather.png",
+      "box": [
+        1630,
+        663,
+        1907,
+        939
+      ]
+    },
+    {
+      "file": "concept-campus-satellite.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        34,
+        47,
+        224,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-satellite-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        245,
+        47,
+        435,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        473,
+        47,
+        663,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-drone-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        686,
+        47,
+        876,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        907,
+        47,
+        1097,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-weather-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1249,
+        47,
+        1439,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-weather-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1460,
+        47,
+        1650,
+        230
+      ]
+    },
+    {
+      "file": "concept-campus-weather-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1685,
+        47,
+        1875,
+        230
+      ]
+    },
+    {
+      "file": "concept-bridge-satellite.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        34,
+        237,
+        224,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-satellite-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        245,
+        237,
+        435,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        473,
+        237,
+        663,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-drone-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        686,
+        237,
+        876,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        907,
+        237,
+        1097,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-weather-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1249,
+        237,
+        1439,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-weather-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1460,
+        237,
+        1650,
+        420
+      ]
+    },
+    {
+      "file": "concept-bridge-weather-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1685,
+        237,
+        1875,
+        420
+      ]
+    },
+    {
+      "file": "concept-plaza-satellite.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        34,
+        426,
+        224,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-satellite-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        245,
+        426,
+        435,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        473,
+        426,
+        663,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-drone-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        686,
+        426,
+        876,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        907,
+        426,
+        1097,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-weather-drone.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1249,
+        426,
+        1439,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-weather-pca.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1460,
+        426,
+        1650,
+        609
+      ]
+    },
+    {
+      "file": "concept-plaza-weather-affinity.webp",
+      "source": "imgs/ocl.png",
+      "box": [
+        1685,
+        426,
+        1875,
+        609
+      ]
+    },
+    {
+      "file": "case-150-1-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        213,
+        87,
+        474,
+        348
+      ]
+    },
+    {
+      "file": "case-150-1-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        213,
+        360,
+        474,
+        635
+      ]
+    },
+    {
+      "file": "case-150-1-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        213,
+        649,
+        474,
+        910
+      ]
+    },
+    {
+      "file": "case-150-2-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        526,
+        87,
+        787,
+        348
+      ]
+    },
+    {
+      "file": "case-150-2-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        526,
+        360,
+        787,
+        635
+      ]
+    },
+    {
+      "file": "case-150-2-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        526,
+        649,
+        787,
+        910
+      ]
+    },
+    {
+      "file": "case-150-3-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        838,
+        87,
+        1099,
+        348
+      ]
+    },
+    {
+      "file": "case-150-3-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        838,
+        360,
+        1099,
+        635
+      ]
+    },
+    {
+      "file": "case-150-3-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        838,
+        649,
+        1099,
+        910
+      ]
+    },
+    {
+      "file": "case-150-4-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1149,
+        87,
+        1410,
+        348
+      ]
+    },
+    {
+      "file": "case-150-4-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1149,
+        360,
+        1410,
+        635
+      ]
+    },
+    {
+      "file": "case-150-4-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1149,
+        649,
+        1410,
+        910
+      ]
+    },
+    {
+      "file": "case-300-1-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1491,
+        87,
+        1752,
+        348
+      ]
+    },
+    {
+      "file": "case-300-1-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1491,
+        360,
+        1752,
+        635
+      ]
+    },
+    {
+      "file": "case-300-1-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1491,
+        649,
+        1752,
+        910
+      ]
+    },
+    {
+      "file": "case-300-2-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1803,
+        87,
+        2064,
+        348
+      ]
+    },
+    {
+      "file": "case-300-2-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1803,
+        360,
+        2064,
+        635
+      ]
+    },
+    {
+      "file": "case-300-2-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        1803,
+        649,
+        2064,
+        910
+      ]
+    },
+    {
+      "file": "case-300-3-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2115,
+        87,
+        2376,
+        348
+      ]
+    },
+    {
+      "file": "case-300-3-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2115,
+        360,
+        2376,
+        635
+      ]
+    },
+    {
+      "file": "case-300-3-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2115,
+        649,
+        2376,
+        910
+      ]
+    },
+    {
+      "file": "case-300-4-query.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2427,
+        87,
+        2688,
+        348
+      ]
+    },
+    {
+      "file": "case-300-4-prediction.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2427,
+        360,
+        2688,
+        635
+      ]
+    },
+    {
+      "file": "case-300-4-truth.webp",
+      "source": "imgs/retrieval.png",
+      "box": [
+        2427,
+        649,
+        2688,
+        910
+      ]
+    }
+  ]
+}

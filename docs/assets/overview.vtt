@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.000
+A UAV image and its satellite location can look very different. Viewpoint, occlusion and appearance complicate cross-view matching.
+
+2
+00:00:10.000 --> 00:00:20.000
+InfoGeo learns object-centric visual concepts. Published PCA features and affinity matrices illustrate structure across views and weather.
+
+3
+00:00:20.000 --> 00:00:30.000
+Cross-view adaptive concept selection, structural relational reasoning and object-centric visual augmentation enhance the descriptors. Optional relational distillation produces InfoGeo*.
+
+4
+00:00:30.000 --> 00:00:40.000
+Compare published InfoGeo and CVcities feature visualizations under fog-rain, fog-snow and rain-snow. Colors are feature PCA, not confidence.
+
+5
+00:00:40.000 --> 00:00:50.000
+At location one, the published top-one match is incorrect at 150 meters and correct at 300 meters. Other cases still fail at the higher altitude.
+
+6
+00:00:50.000 --> 00:01:00.000
+Table one reports four cross-dataset transfers. Both the full and distilled variants are compared with the strongest baseline for each transfer.

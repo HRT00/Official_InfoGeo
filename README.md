@@ -43,6 +43,7 @@
 
 ## <a id="news"></a> 🔥 News
 
+- 🎬 **December 13, 2026:** The [interactive project demo](https://hrt00.github.io/Official_InfoGeo/) is live: a 60-second overview, visual-concept and weather explorers, retrieval cases, and filterable paper results. Original ICML figures are preserved.
 - 🚀 **July 30, 2026:** The InfoGeo model and evaluation code are now open source.
 - 🚩 **June 13, 2026:** The InfoGeo model checkpoints have been released.
 - 😃 **May 26, 2026:** InfoGeo was featured on [WeChat](https://mp.weixin.qq.com/s/S_7yeJJbXJIqsDUSS8Mf-w) (公众号：**Visual-Language Navigation / 视觉语言导航**).
@@ -53,6 +54,7 @@
 ## ✨ Highlights
 
 - **Object-centric representations.** Learn structural relations across UAV and satellite views to handle visual clutter.
+- **Interactive research demos.** [Explore published visual concepts, weather comparisons and retrieval cases](https://hrt00.github.io/Official_InfoGeo/#explore), or [download the captioned overview video](https://hrt00.github.io/Official_InfoGeo/assets/infogeo-overview.mp4). These demos replay published evidence; released model evaluation uses the recipes below.
 - **An information bottleneck perspective.** Preserve view-invariant information while suppressing view-specific noise.
 - **Ready-to-run experiment recipes.** Shared training and evaluation entry points with DenseUAV, University-1652 and GTA-UAV launchers.
 - **Traceable reproduction results.** Released checkpoint evaluation logs report **89.85%** and **92.73%** R@1 for transfer from DenseUAV and University-1652 to SUES-200 at 150 m.
