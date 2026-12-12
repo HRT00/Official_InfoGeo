@@ -78,7 +78,7 @@ def main():
     for scene in data['weather']:
         image = base(3, 'Inspect the features under adverse weather.',
                      scene['label'] + ' · University-1652 → SUES-200',
-                     'Original Figure 12 panels. Feature PCA visualizations, not confidence maps or generated predictions.')
+                     'Figure 12 display copies; red outlines locally retouched. PCA colors are not confidence. Originals linked on site.')
         d = ImageDraw.Draw(image)
         for x, label, color in [(320, 'INPUT', MUTED), (660, 'CVCITIES', MUTED), (1000, 'INFOGEO', BLUE)]:
             text(d, (x, 198), label, 14, color, True, 'ma')
@@ -161,7 +161,7 @@ def main():
         'A UAV image and its satellite location can look very different. Viewpoint, occlusion and appearance complicate cross-view matching.',
         'InfoGeo learns object-centric visual concepts. Published PCA features and affinity matrices illustrate structure across views and weather.',
         'Cross-view adaptive concept selection, structural relational reasoning and object-centric visual augmentation enhance the descriptors. Optional relational distillation produces InfoGeo*.',
-        'Compare published InfoGeo and CVcities feature visualizations under fog-rain, fog-snow and rain-snow. Colors are feature PCA, not confidence.',
+        'Compare InfoGeo and CVcities under fog-rain, fog-snow and rain-snow. Red annotation outlines are locally retouched for display. Colors are feature PCA, not confidence.',
         'At location one, the published top-one match is incorrect at 150 meters and correct at 300 meters. Other cases still fail at the higher altitude.',
         'Table one reports four cross-dataset transfers. Both the full and distilled variants are compared with the strongest baseline for each transfer.'
     ]

@@ -1,7 +1,7 @@
 """Build the project demo from pinned paper figures, tables and released logs.
 
-Original ICML figure artwork is preserved. Crops are pixel-exact, lossless WebP;
-no segmentation, predictions, attention weights or measurements are generated.
+Original ICML figures are preserved. Six weather display crops use a documented
+red-outline-only retouch; other crops remain pixel-exact, lossless WebP.
 """
 from pathlib import Path
 import csv
@@ -67,7 +67,7 @@ def main():
     originals = extracted / 'imgs'
     provenance = {'paper': PAPER, 'sourceArchive': SOURCE,
                   'archiveSHA256': hashlib.sha256(archive_path.read_bytes()).hexdigest(),
-                  'policy': 'Original ICML artwork retained; lossless crops only. No generated research imagery.',
+                  'policy': 'Original ICML figures retained. Six Fog + rain display crops have red annotation strokes retouched; all other crops are pixel-exact.',
                   'figures': [], 'crops': []}
     for source, slug, number in [('test', 'motivation', 1), ('overall', 'framework', 2),
                                   ('cvvr', 'concept-reasoner', 3), ('ocl', 'object-concepts', 4),
@@ -79,9 +79,11 @@ def main():
         provenance['figures'].append({'figure': number, 'file': slug + '.png', 'original': 'imgs/' + source + '.png',
                                       'sha256': hashlib.sha256(src.read_bytes()).hexdigest()})
 
-    def crop(source, filename, rect):
-        Image.open(originals / source).crop(rect).save(OUT / filename, lossless=True)
-        provenance['crops'].append({'file': filename, 'source': 'imgs/' + source, 'box': rect})
+    def crop(source, filename, rect, display_source=None):
+        Image.open(OUT / display_source if display_source else originals / source).crop(rect).save(OUT / filename, lossless=True)
+        record = {'file': filename, 'source': 'imgs/' + source, 'box': rect}
+        if display_source: record['displaySource'] = display_source
+        provenance['crops'].append(record)
         return 'assets/' + filename
 
     weather = []
@@ -89,7 +91,7 @@ def main():
     rows = [(54, 330), (357, 633), (663, 939)]
     kinds = ['satellite', 'drone', 'infogeo-satellite', 'infogeo-drone', 'baseline-satellite', 'baseline-drone']
     for index, (slug, label) in enumerate([('fog-rain', 'Fog + rain'), ('fog-snow', 'Fog + snow'), ('rain-snow', 'Rain + snow')]):
-        panels = {kind: crop('dino_weather.png', f'{slug}-{kind}.webp', (x0, rows[index][0], x1, rows[index][1]))
+        panels = {kind: crop('dino_weather.png', f'{slug}-{kind}.webp', (x0, rows[index][0], x1, rows[index][1]), 'weather-display.png' if index == 0 else None)
                   for kind, (x0, x1) in zip(kinds, columns)}
         weather.append({'id': slug, 'label': label, 'panels': panels})
 
@@ -158,6 +160,11 @@ def main():
                      'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
     data = {'paper': PAPER, 'weather': weather, 'concepts': concepts, 'retrieval': retrieval, 'protocols': protocols, 'logs': logs}
     (ROOT / 'docs/data.js').write_text('window.INFOGEO_DATA = ' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
+    provenance['displayEdit'] = {'file': 'weather-display.png', 'original': 'weather.png',
+        'sha256': hashlib.sha256((OUT / 'weather-display.png').read_bytes()).hexdigest(),
+        'operation': 'Built-in imagegen red rectangle removal, composited only within 5-pixel outline bands. Occluded pixels are reconstructed, not recovered measurements.',
+        'rectanglesInclusive': [[231,160,329,247],[477,102,575,190],[840,145,962,262],[1087,88,1208,204],[1460,144,1581,261],[1710,96,1831,213]],
+        'outsideExpansion': 1, 'insideExpansion': 3}
     (OUT / 'provenance.json').write_text(json.dumps(provenance, indent=2), encoding='utf-8')
     with (OUT / 'results.csv').open('w', encoding='utf-8', newline='') as handle:
         writer = csv.writer(handle)
@@ -166,7 +173,7 @@ def main():
             for row in protocol['rows']:
                 for domain, values in zip(protocol['domains'], row['values']):
                     writer.writerow([protocol['label'], domain, row['name'], *values, protocol['source']])
-    print('Prepared original ICML figures, 66 exact crops, 147 result pairs and 2 released evaluation records.')
+    print('Prepared original ICML figures, 60 exact crops, 6 red-outline-retouched crops, 147 result pairs and 2 released evaluation records.')
 
 
 if __name__ == '__main__':

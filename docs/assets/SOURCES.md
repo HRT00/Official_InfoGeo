@@ -13,10 +13,12 @@ Pinned paper: [arXiv:2605.07099v5](https://arxiv.org/html/2605.07099v5). Origina
 | Concept reasoner | Figure 3, `imgs/cvvr.png` | Original PNG; lossless WebP display copy |
 | Object concepts | Figure 4, `imgs/ocl.png` | Pixel-exact crops; switch clear/weather query and affinity images |
 | Inference variants | Figure 9, `imgs/inference.png` | Original PNG; lossless WebP display copy |
-| Weather comparison | Figure 12, `imgs/dino_weather.png` | Pixel-exact crops; clipping reveals InfoGeo or CVcities features |
+| Weather comparison | Figure 12, `imgs/dino_weather.png` | Six Fog + rain display crops have red annotation outlines retouched; other crops are pixel-exact |
 | Retrieval cases | Figure 13, `imgs/retrieval.png` | Pixel-exact crops; switch location and altitude |
 
-The paper's ICML figure style, colors, labels and annotations are retained. No generated replacement framework, motivation artwork, empirical heatmaps, semantic masks, affinity values or retrieval scores are included. Lossless image crops do not add model output. PCA colors are not calibrated confidence or semantic classes. Location 1–4 are the paper's case identifiers, not released dataset IDs.
+The paper's original figures, including the framework and motivation artwork, are retained unchanged. The six red rectangle outlines in the Fog + rain website display are removed with a built-in imagegen edit, restricted by exact compositing to 12,990 pixels in narrow outline bands (0.73% of Figure 12). Outside those bands every pixel is identical to the original. Pixels hidden by the red strokes are reconstructed for presentation, not recovered model measurements. The blue/purple outlines in other weather rows are unchanged. The unedited `weather.png` remains accessible beside the comparison. See `tools/demo/IMAGE_EDITS.md` for the prompt and `provenance.json` for the precise boundaries and hash.
+
+No generated replacement framework, motivation artwork, semantic masks, affinity values or retrieval scores are included. PCA colors are not calibrated confidence or semantic classes. Location 1–4 are the paper's case identifiers, not released dataset IDs.
 
 Figure 13 shows four failures at 150 m. At 300 m, locations 1 and 2 are correct; locations 3 and 4 remain incorrect. These selected examples do not estimate dataset accuracy. Explanations follow [Appendix D.3](https://arxiv.org/html/2605.07099v5#A4.SS3).
 
@@ -28,7 +30,11 @@ The checkpoint records are read separately from `results/dense_to_sues150/eval.l
 
 ## Overview video
 
-`infogeo-overview.mp4` is a 60-second, 1280×720, 24 fps silent montage rendered from these original images and reported values. It has six English caption chapters in `overview.vtt`. The final chart animates bar length to its reported value; it does not simulate training or inference. The poster juxtaposes published panels to introduce the method; it is not a new retrieval result.
+`infogeo-overview.mp4` is a 60-second, 1280×720, 24 fps silent montage rendered from these images and reported values, including the same red-outline-retouched Fog + rain display copies. It has six English caption chapters in `overview.vtt`. The weather chapter identifies the retouch. The final chart animates bar length to its reported value; it does not simulate training or inference. The poster juxtaposes published panels to introduce the method; it is not a new retrieval result.
+
+## Conference identity
+
+`ICML-logo.svg` is the unmodified official logo served by [ICML](https://icml.cc/static/core/img/ICML-logo.svg) and displayed on the [2026 conference site](https://icml.cc/Conferences/2026). The adjacent year is webpage text, not a modification of the logo. The mark belongs to its respective owner.
 
 ## Rebuild
 

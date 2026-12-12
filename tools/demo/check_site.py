@@ -47,7 +47,8 @@ for original in provenance['figures']:
     assert hashlib.sha256((SITE/'assets'/original['file']).read_bytes()).hexdigest() == original['sha256']
 if (WORK/'paper-source/imgs').exists():
     for item in provenance['crops']:
-        source = Image.open(WORK/'paper-source'/item['source']).crop(item['box']).convert('RGB')
+        source_path = SITE/'assets'/item['displaySource'] if 'displaySource' in item else WORK/'paper-source'/item['source']
+        source = Image.open(source_path).crop(item['box']).convert('RGB')
         saved = Image.open(SITE/'assets'/item['file']).convert('RGB')
         assert source.size == saved.size
         assert not ImageChops.difference(source,saved).getbbox(), item['file']
@@ -92,4 +93,18 @@ metadata=next(reader);reader.close()
 assert metadata['size']==(1280,720) and abs(metadata['duration']-60)<.05,metadata
 vtt=(SITE/'assets/overview.vtt').read_text(encoding='utf-8')
 assert vtt.startswith('WEBVTT') and vtt.count('-->')==6 and '00:01:00.000' in vtt
-print('PASS: links/IDs, 7 original figures, 66 pixel-exact crops, 147 source-checked result pairs, 8 retrieval cases, 2 logs, 60-second video and 6 captions.')
+# Verify the retouch cannot change any pixel outside the six annotation bands.
+original = Image.open(SITE/'assets/weather.png').convert('RGB')
+display = Image.open(SITE/'assets/weather-display.png').convert('RGB')
+edit = provenance['displayEdit']
+assert hashlib.sha256((SITE/'assets/weather-display.png').read_bytes()).hexdigest() == edit['sha256']
+diff = ImageChops.difference(original, display)
+allowed = set()
+for x0,y0,x1,y1 in edit['rectanglesInclusive']:
+    for y in range(y0-1,y1+2):
+        for x in range(x0-1,x1+2):
+            if x<=x0+3 or x>=x1-3 or y<=y0+3 or y>=y1-3: allowed.add((x,y))
+for y in range(diff.height):
+    for x in range(diff.width):
+        if diff.getpixel((x,y)) != (0,0,0): assert (x,y) in allowed, (x,y)
+print('PASS: links/IDs, 7 original figures, 60 exact + 6 display crops, retouch confined to annotation bands, 147 result pairs, 8 cases, 2 logs, 60-second video and captions.')

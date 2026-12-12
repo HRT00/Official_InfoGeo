@@ -2,7 +2,7 @@
   "paper": "https://arxiv.org/html/2605.07099v5",
   "sourceArchive": "https://arxiv.org/src/2605.07099v5",
   "archiveSHA256": "d418b13b197da888fa93abe0bf568f03af887e269b1fc7260155e5318b06dc28",
-  "policy": "Original ICML artwork retained; lossless crops only. No generated research imagery.",
+  "policy": "Original ICML figures retained. Six Fog + rain display crops have red annotation strokes retouched; all other crops are pixel-exact.",
   "figures": [
     {
       "figure": 1,
@@ -56,7 +56,8 @@
         54,
         371,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-rain-drone.webp",
@@ -66,7 +67,8 @@
         54,
         664,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-rain-infogeo-satellite.webp",
@@ -76,7 +78,8 @@
         54,
         991,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-rain-infogeo-drone.webp",
@@ -86,7 +89,8 @@
         54,
         1286,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-rain-baseline-satellite.webp",
@@ -96,7 +100,8 @@
         54,
         1612,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-rain-baseline-drone.webp",
@@ -106,7 +111,8 @@
         54,
         1907,
         330
-      ]
+      ],
+      "displaySource": "weather-display.png"
     },
     {
       "file": "fog-snow-satellite.webp",
@@ -708,5 +714,51 @@
         910
       ]
     }
-  ]
+  ],
+  "displayEdit": {
+    "file": "weather-display.png",
+    "original": "weather.png",
+    "sha256": "47157e909aa4f72adebe30de0f4795c36bd3f04e928d8eae9acae2d45be9e032",
+    "operation": "Built-in imagegen red rectangle removal, composited only within 5-pixel outline bands. Occluded pixels are reconstructed, not recovered measurements.",
+    "rectanglesInclusive": [
+      [
+        231,
+        160,
+        329,
+        247
+      ],
+      [
+        477,
+        102,
+        575,
+        190
+      ],
+      [
+        840,
+        145,
+        962,
+        262
+      ],
+      [
+        1087,
+        88,
+        1208,
+        204
+      ],
+      [
+        1460,
+        144,
+        1581,
+        261
+      ],
+      [
+        1710,
+        96,
+        1831,
+        213
+      ]
+    ],
+    "outsideExpansion": 1,
+    "insideExpansion": 3
+  }
 }

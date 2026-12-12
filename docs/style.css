@@ -320,3 +320,10 @@ footer>p{order:3;width:100%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
 @media(max-width:600px){.controls>div:first-child{flex-basis:100%}}
+.hero>.eyebrow{gap:22px;flex-wrap:wrap}
+.venue{display:inline-flex;align-items:center;gap:13px;padding:0 18px 0 0;border:0;border-right:1px solid var(--line);border-radius:0;background:transparent;color:var(--blue);font-size:17px;letter-spacing:.03em}
+.venue img{width:111px;height:auto}
+.venue:hover{text-decoration:none;opacity:.85}
+.hero-line{line-height:1.32}
+.hero-description{max-width:870px;margin-left:auto;margin-right:auto}
+@media(max-width:600px){.hero>.eyebrow{gap:14px}.venue{padding:0;border-right:0;font-size:15px}.venue img{width:96px}.hero>.eyebrow>span{flex-basis:100%}.hero-line{font-size:25px}.hero-description{font-size:13px}}

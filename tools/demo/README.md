@@ -14,7 +14,7 @@ node tools/demo/serve.mjs 4174
 
 On Windows, use `py -3` in place of `python`. The movie renderer defaults to Arial in `C:/Windows/Fonts`; elsewhere set `INFOGEO_FONT_REGULAR` and `INFOGEO_FONT_BOLD` to font file paths. `imageio-ffmpeg` supplies FFmpeg. The ignored `.demo-work/` directory caches the pinned arXiv HTML/source archive and rendered check frames. It does not contain model weights or private data.
 
-`prepare_assets.py` preserves original figures, makes lossless crops, extracts Tables 1/3/9/10 and reads the two committed evaluation logs. `render_film.py` makes a 60-second silent MP4 with captions. `check_site.py` verifies asset paths, original image hashes/crops, numeric evidence, CSV and video metadata.
+`prepare_assets.py` preserves original figures, makes lossless crops, extracts Tables 1/3/9/10 and reads the two committed evaluation logs. Six Fog + rain crops use the committed `weather-display.png`, whose red annotation strokes have been locally retouched. All other figure pixels are unchanged. `render_film.py` makes a 60-second silent MP4 with captions. `check_site.py` verifies asset paths, original hashes/crops, the exact retouch boundary, numeric evidence, CSV and video metadata. See `IMAGE_EDITS.md` for the edit prompt and `apply_weather_edit.ps1` for the narrow-band composition step.
 
 ## Contents
 
