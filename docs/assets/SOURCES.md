@@ -32,6 +32,10 @@ The checkpoint records are read separately from `results/dense_to_sues150/eval.l
 
 `infogeo-overview.mp4` is a 60-second, 1280×720, 24 fps silent montage rendered from these images and reported values, including the same red-outline-retouched Fog + rain display copies. It has six English caption chapters in `overview.vtt`. The weather chapter identifies the retouch. The final chart animates bar length to its reported value; it does not simulate training or inference. The poster juxtaposes published panels to introduce the method; it is not a new retrieval result.
 
+## University identity
+
+`cuhk-shenzhen.png` is the [original bilingual university logo](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png) from the [CUHK-Shenzhen homepage](https://www.cuhk.edu.cn/en). The crest and names are displayed together in their original proportions.
+
 ## Conference identity
 
 `ICML-logo.svg` is the unmodified official logo served by [ICML](https://icml.cc/static/core/img/ICML-logo.svg) and displayed on the [2026 conference site](https://icml.cc/Conferences/2026). The adjacent year is webpage text, not a modification of the logo. The mark belongs to its respective owner.

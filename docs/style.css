@@ -34,9 +34,13 @@ code{font-family:Consolas,"Courier New",monospace;font-size:.9em}
 .topnav{height:66px;border-bottom:1px solid var(--line);background:#fffffff5;position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
 .nav-inner{width:min(1280px,calc(100% - 48px));margin:auto;display:flex;align-items:center;height:100%;gap:34px}
 .brand{display:flex;gap:9px;align-items:center;font-weight:750;font-size:19px;color:var(--ink)}
+.nav-identity{display:flex;align-items:center;gap:20px;min-width:0}
+.university{display:flex;align-items:center;width:266px;min-height:44px;min-width:0}
+.university img{width:100%;height:auto}
+.nav-identity .brand{padding-left:20px;border-left:1px solid var(--line);flex-shrink:0}
 .nav-links{display:flex;gap:27px;margin-left:auto;font-size:13px}
 .nav-links a{color:var(--muted)}
-.nav-code{font-weight:650;font-size:13px}
+.nav-code{font-weight:650;font-size:13px;white-space:nowrap}
 .hero{text-align:center;padding:64px 0 38px}
 .hero>.eyebrow{display:flex;justify-content:center;gap:15px;align-items:center}
 .venue{border:1px solid #cad8ec;background:#eef3fb;border-radius:4px;color:var(--blue);padding:4px 10px}
@@ -204,13 +208,24 @@ footer .brand{font-size:17px}
 .chapters{grid-template-columns:repeat(3,1fr)}
 }
 
+@media(max-width:900px){
+  .nav-identity{gap:14px}
+  .nav-identity .brand{padding-left:14px}
+  .university{width:230px}
+}
+@media(max-width:800px){
+  .nav-identity .brand{display:none}
+  .nav-inner{gap:14px}
+  .nav-links{gap:14px}
+}
 @media(max-width:600px){html{scroll-padding-top:75px}
 .wrap{width:calc(100% - 32px)}
 .topnav{height:58px}
-.nav-inner{gap:14px}
+.nav-inner,.nav-links{gap:clamp(8px,3vw,14px)}
+.nav-inner{width:calc(100% - 24px)}
 .brand{font-size:17px;gap:5px}
 .brand img{width:24px;height:24px}
-.nav-links{gap:14px;font-size:11px}
+.nav-links{font-size:11px}
 .nav-links a:nth-child(1),.nav-links a:nth-child(2),.nav-links a:nth-child(5){display:none}
 .nav-code{font-size:11px}
 .hero{padding:38px 0 26px}
@@ -317,6 +332,10 @@ footer{flex-wrap:wrap;padding:28px 0;gap:20px;font-size:11px}
 footer>p{order:3;width:100%}
 }
 
+@media(max-width:360px){
+  .result-stat{padding-inline:5px}
+  .result-stat strong{font-size:20px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
 @media(max-width:600px){.controls>div:first-child{flex-basis:100%}}
