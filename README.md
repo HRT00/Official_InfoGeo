@@ -81,7 +81,6 @@
 | --- | --- | ---: | ---: | --- | --- |
 | DenseUAV | SUES-200 · 150 m | **89.8500** | 91.6127 | [Launcher](scripts/dense_to_sues150.sh) | [Epoch 1](results/dense_to_sues150/eval.log) |
 | University-1652 | SUES-200 · 150 m | **92.7250** | 93.9302 | [Launcher](scripts/university_to_sues150.sh) | [Epoch 28](results/university_to_sues150/eval.log) |
-| GTA-UAV | GTA-UAV · cross-area | — | — | [Launcher](scripts/gta_cross_area.sh) | Not included in released logs |
 
 SUES-200 results use drone-to-satellite retrieval with **4,000 queries**, **200 gallery images** and evaluation batch size **128**. See [reproduction logs](#reproduction) for recorded environments. A dash means that this repository does not include a corresponding evaluation record.
 
