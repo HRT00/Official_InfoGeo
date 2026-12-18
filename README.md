@@ -43,7 +43,7 @@
 
 ## <a id="news"></a> 🔥 News
 
-- 🎬 **December 13, 2026:** The [interactive project demo](https://hrt00.github.io/Official_InfoGeo/) is live: a 60-second overview, visual-concept and weather explorers, retrieval cases, and filterable paper results. Original ICML figures are preserved.
+- 🎬 **December 13, 2026:** The [interactive project demo](https://hrt00.github.io/Official_InfoGeo/) is live: a 60-second overview, visual-concept and weather explorers, retrieval cases, and filterable paper results.
 - 🚀 **July 30, 2026:** The InfoGeo model and evaluation code are now open source.
 - 🚩 **June 13, 2026:** The InfoGeo model checkpoints have been released.
 - 😃 **May 26, 2026:** InfoGeo was featured on [WeChat](https://mp.weixin.qq.com/s/S_7yeJJbXJIqsDUSS8Mf-w) (公众号：**Visual-Language Navigation / 视觉语言导航**).
